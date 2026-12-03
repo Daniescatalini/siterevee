@@ -1857,3 +1857,64 @@ span strong,
 .article-author h2 strong {
   color: inherit !important;
 }
+
+.journal-masthead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+.journal-quote-link {
+  padding-inline: 16px;
+  border-radius: 999px;
+  font-size: .72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.journal-body :is(#materias, #colunistas) {
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 950px) {
+  .journal-masthead {
+    column-gap: 16px;
+  }
+
+  .journal-primary-nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  .journal-masthead {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-block: 11px 7px;
+    row-gap: 3px;
+  }
+
+  .journal-masthead .journal-wordmark {
+    min-width: 0;
+    font-size: clamp(1.1rem, 5vw, 1.45rem);
+  }
+
+  .journal-primary-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-width: 0;
+  }
+
+  .journal-primary-nav a {
+    padding-block: 9px;
+  }
+
+  .journal-quote-link {
+    grid-column: 2;
+    grid-row: 1;
+    padding-inline: 10px;
+    font-size: .67rem;
+  }
+}

@@ -19,18 +19,8 @@
 /revee-brand                   /revee-brand.html                  200
 /contact.html                  /aplicar                           301!
 /aplicar                       /contact.html                      200
-/case-carq.html                /projetos/c-arq                    301!
-/projetos/c-arq                /case-carq.html                    200
 /case-beleza-wellness.html     /projetos/beleza-wellness         301!
 /projetos/beleza-wellness      /case-beleza-wellness.html        200
-/case-cavalicarvalho.html      /projetos/cavali-carvalho         301!
-/projetos/cavali-carvalho      /case-cavalicarvalho.html         200
-/case-studio-natalia-deitos.html /projetos/studio-natalia-deitos 301!
-/projetos/studio-natalia-deitos /case-studio-natalia-deitos.html 200
-/case-gourmet-house.html        /projetos/gourmet-house          301!
-/projetos/gourmet-house         /case-gourmet-house.html         200
-/case-vontri.html               /projetos/vontri                 301!
-/projetos/vontri                /case-vontri.html                200
 
 /case-zurali.html               /projetos/zurali                 301!
 /projetos/zurali                /case-zurali.html                200
@@ -38,5 +28,28 @@
 /case-rallen.html               /projetos/rallen                 301!
 /projetos/rallen                /case-rallen.html                200
 
+/case-unare.html /projetos/unare 301!
+/projetos/unare /case-unare.html 200
 /case-calari.html /projetos/calari 301!
 /projetos/calari /case-calari.html 200
+/case-instituto-moda-regenerativa.html /projetos/instituto-moda-regenerativa 301!
+/projetos/instituto-moda-regenerativa /case-instituto-moda-regenerativa.html 200
+/case-reuse-vintage.html /projetos/reuse-vintage 301!
+/projetos/reuse-vintage /case-reuse-vintage.html 200
+
+# Cases arquivados. Os arquivos e as imagens continuam no repositório.
+/projetos/c-arq /projetos 302!
+/case-carq.html /projetos 302!
+/case-carq /projetos 302!
+/projetos/cavali-carvalho /projetos 302!
+/case-cavalicarvalho.html /projetos 302!
+/case-cavalicarvalho /projetos 302!
+/projetos/studio-natalia-deitos /projetos 302!
+/case-studio-natalia-deitos.html /projetos 302!
+/case-studio-natalia-deitos /projetos 302!
+/projetos/gourmet-house /projetos 302!
+/case-gourmet-house.html /projetos 302!
+/case-gourmet-house /projetos 302!
+/projetos/vontri /projetos 302!
+/case-vontri.html /projetos 302!
+/case-vontri /projetos 302!

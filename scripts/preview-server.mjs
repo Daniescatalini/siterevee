@@ -15,16 +15,20 @@ const routes = new Map([
   ["/journal", "journal.html"],
   ["/thejournal", "journal.html"],
   ["/daniela-escatalini", "daniela-escatalini.html"],
-  ["/projetos/c-arq", "case-carq.html"],
   ["/projetos/beleza-wellness", "case-beleza-wellness.html"],
-  ["/projetos/cavali-carvalho", "case-cavalicarvalho.html"],
-  ["/projetos/studio-natalia-deitos", "case-studio-natalia-deitos.html"],
-  ["/projetos/gourmet-house", "case-gourmet-house.html"],
-  ["/projetos/vontri", "case-vontri.html"],
   ["/projetos/zurali", "case-zurali.html"],
   ["/projetos/rallen", "case-rallen.html"],
+  ["/projetos/unare", "case-unare.html"],
   ["/projetos/calari", "case-calari.html"],
+  ["/projetos/instituto-moda-regenerativa", "case-instituto-moda-regenerativa.html"],
+  ["/projetos/reuse-vintage", "case-reuse-vintage.html"],
 ]);
+const redirects = new Map(
+  fs.readFileSync(path.join(root, "_redirects"), "utf8").split("\n")
+    .map((line) => line.trim().split(/\s+/))
+    .filter(([, , status]) => status === "302!")
+    .map(([from, to]) => [from, to]),
+);
 const mimeTypes = {
   ".css": "text/css; charset=utf-8",
   ".html": "text/html; charset=utf-8",
@@ -44,6 +48,13 @@ const mimeTypes = {
 
 const server = http.createServer((request, response) => {
   const pathname = decodeURIComponent(new URL(request.url, `http://${request.headers.host}`).pathname).replace(/\/$/, "") || "/";
+  const redirect = redirects.get(pathname);
+  if (redirect) {
+    response.writeHead(302, { Location: redirect });
+    response.end();
+    return;
+  }
+
   let relativePath = routes.get(pathname);
   if (!relativePath && pathname.startsWith("/journal/")) relativePath = `journal-${pathname.slice("/journal/".length)}.html`;
   if (!relativePath && pathname.startsWith("/thejournal/")) relativePath = `journal-${pathname.slice("/thejournal/".length)}.html`;

@@ -42,6 +42,7 @@
     <link rel="preload" href="assets/fonts/NeueMontreal-Regular.otf" as="font" type="font/otf" crossorigin />
     <link rel="preload" href="assets/fonts/Montserrat-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="styles.css?v=services-20261013" />
+    <link rel="stylesheet" href="/site-theme.css" />
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -208,7 +209,7 @@
   ]
 }</script>
   </head>
-  <body>
+  <body class="site-standard">
     <header class="site-header">
       <a class="brand-mark" href="/" aria-label="Revee Brand">
         <img decoding="async" src="assets/brand/revee-brand-logo-oficial.svg" alt="Revee Brand — identidade visual e naming">
@@ -235,10 +236,9 @@
     <main class="page">
       <section class="page-hero services-hero">
         <div class="section-label">Serviços</div>
-        <h1 class="page-intro" data-type-hero>Nomes e identidades<br>para a sua marca de moda.</h1>
+        <h1 class="page-intro" data-type-hero>Naming e identidade visual para <strong class="site-heading-accent">marcas de moda.</strong></h1>
         <div class="service-hero-copy">
-          <p>Criamos marcas do zero e renovamos identidades que já existem. Cada projeto parte do seu momento, dos seus produtos e da personalidade que deseja expressar.</p>
-          <p>Você pode desenvolver o nome, a identidade visual ou os dois em um mesmo processo.</p>
+          <p>Crie o nome e a identidade do seu lançamento ou renove uma marca que já cresceu. Você pode contratar os serviços juntos ou separadamente.</p>
         </div>
         <a class="page-hero-cta" href="/aplicar">Iniciar um projeto</a>
         <p class="service-support-line">Identidade visual · Naming · Redesign · Renaming · Conceito · Direção criativa</p>
@@ -253,49 +253,49 @@
         </div>
         <div class="service-accordion services-page-accordion">
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>01 · Naming + Identidade Visual</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para quem está preparando o lançamento de uma marca e quer criar nome e identidade de forma integrada. A pesquisa e o conceito orientam tanto as palavras quanto as escolhas visuais.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-naming-identidade"><span>01 · Naming + Identidade Visual</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-naming-identidade">
+              <p>Para quem está preparando o lançamento de uma marca e quer <strong class="site-service-accent">criar nome e identidade de forma integrada.</strong> A pesquisa e o conceito orientam tanto as palavras quanto as escolhas visuais.</p>
               <p class="service-items">Imersão · Pesquisa · Naming · Conceito · Identidade visual · Guia de uso</p>
               <a class="service-card-cta" href="/aplicar">Criar minha marca →</a>
             </div>
           </article>
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>02 · Identidade Visual</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para quem já tem um nome e precisa construir sua expressão visual. Desenvolvemos um sistema que conecta a personalidade da marca às formas, às letras e às cores.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-identidade"><span>02 · Identidade Visual</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-identidade">
+              <p>Para quem já tem um nome e precisa <strong class="site-service-accent">construir sua expressão visual.</strong> Desenvolvemos um sistema que conecta a personalidade da marca às formas, às letras e às cores.</p>
               <p class="service-items">Direção criativa · Logotipo · Paleta de cores · Tipografia · Elementos gráficos · Guia de uso</p>
               <a class="service-card-cta" href="/aplicar">Criar minha identidade →</a>
             </div>
           </article>
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>03 · Naming</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para quem procura um nome alinhado à história, ao produto e ao público da marca. Exploramos caminhos criativos considerando significado, sonoridade, escrita e possibilidades de uso.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-naming"><span>03 · Naming</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-naming">
+              <p>Para quem procura <strong class="site-service-accent">um nome alinhado à história, ao produto e ao público da marca.</strong> Exploramos caminhos criativos considerando significado, sonoridade, escrita e possibilidades de uso.</p>
               <p class="service-items">Pesquisa · Critérios de criação · Desenvolvimento de nomes · Análises preliminares · Apresentação conceitual</p>
               <a class="service-card-cta" href="/aplicar">Criar o nome da minha marca →</a>
             </div>
           </article>
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>04 · Redesign de Identidade</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para marcas cuja imagem já não acompanha o negócio. Investigamos o que funciona, o que tem reconhecimento e o que precisa mudar para construir uma identidade adequada à nova fase.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-redesign"><span>04 · Redesign de Identidade</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-redesign">
+              <p>Para marcas cuja <strong class="site-service-accent">imagem já não acompanha o negócio.</strong> Investigamos o que funciona, o que tem reconhecimento e o que precisa mudar para construir uma identidade adequada à nova fase.</p>
               <p class="service-items">Análise visual · Direção criativa · Redesenho · Sistema de identidade · Guia de uso</p>
               <a class="service-card-cta" href="/aplicar">Renovar minha identidade →</a>
             </div>
           </article>
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>05 · Renaming</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para marcas existentes que precisam de um novo nome. Entendemos os motivos da mudança e os vínculos que merecem ser considerados antes de definir os caminhos de criação.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-renaming"><span>05 · Renaming</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-renaming">
+              <p>Para marcas existentes que <strong class="site-service-accent">precisam de um novo nome.</strong> Entendemos os motivos da mudança e os vínculos que merecem ser considerados antes de definir os caminhos de criação.</p>
               <p class="service-items">Análise do nome atual · Critérios · Exploração criativa · Análises preliminares · Novo nome</p>
               <a class="service-card-cta" href="/aplicar">Conversar sobre a mudança de nome →</a>
             </div>
           </article>
           <article class="service-row">
-            <button type="button" class="service-toggle"><span>06 · Novo Nome + Nova Identidade</span><strong>+</strong></button>
-            <div class="service-content">
-              <p><em>Para marcas que vão transformar nome e identidade visual. Desenvolvemos os dois a partir de uma direção comum, conectada à história do negócio e ao que ele pretende construir.</em></p>
+            <button type="button" class="service-toggle" aria-expanded="false" aria-controls="service-nome-identidade"><span>06 · Novo Nome + Nova Identidade</span><strong aria-hidden="true">+</strong></button>
+            <div class="service-content" id="service-nome-identidade">
+              <p>Para marcas que vão <strong class="site-service-accent">transformar nome e identidade visual.</strong> Desenvolvemos os dois a partir de uma direção comum, conectada à história do negócio e ao que ele pretende construir.</p>
               <p class="service-items">Imersão · Renaming · Conceito · Identidade visual · Guia de uso</p>
               <a class="service-card-cta" href="/aplicar">Criar a nova fase da minha marca →</a>
             </div>
@@ -304,15 +304,13 @@
       </section>
       <section class="service-direction reveal word-reveal">
         <span class="section-label">Vamos entender seu momento</span>
-        <h2>Ainda não sabe<br>por onde começar?</h2>
-        <p>Você pode chegar com uma dúvida.</p>
-        <p>Talvez sua marca precise de uma identidade completa. Talvez existam elementos que mereçam permanecer. Ou a questão comece pelo nome.</p>
-        <p>Conhecemos o que você já tem, entendemos o que deseja mudar e indicamos um caminho de criação com escopo definido.</p>
-        <a class="page-hero-cta" href="/aplicar">Conversar sobre minha marca</a>
+        <h2>Ainda não sabe <strong>por onde começar?</strong></h2>
+        <p>Conte o que precisa mudar na sua marca. A proposta vai detalhar <strong>o que criar ou renovar,</strong> com entregas, prazo e investimento.</p>
+        <a class="page-hero-cta" href="/aplicar">Solicitar orçamento</a>
       </section>
       <section class="service-premium reveal word-reveal">
         <span class="section-label">Nosso compromisso com a criação</span>
-        <h2>Uma identidade que<br>faz sentido para você.</h2>
+        <h2>Uma identidade que <strong>faz sentido para você.</strong></h2>
         <p>Seu projeto parte de uma investigação sobre o negócio, o público e as referências da marca. Essa compreensão orienta o conceito e as decisões criativas.</p>
         <p>Você recebe uma apresentação que explica as escolhas e mostra como elas funcionam em conjunto. Cada etapa tem um propósito, do primeiro estudo à entrega final.</p>
       </section>
@@ -351,7 +349,7 @@
         </div>
       </section>
       <section class="service-final-cta reveal word-reveal">
-        <h2>O que você quer<br>construir com sua marca?</h2>
+        <h2>O que você quer <strong class="site-heading-accent">construir com sua marca?</strong></h2>
         <p>Conte sua ideia, sua história ou o que precisa mudar. Vamos encontrar o ponto de partida para a criação.</p>
         <div class="service-final-actions">
           <a class="page-hero-cta" href="/aplicar">Iniciar um projeto</a>

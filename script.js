@@ -60,89 +60,67 @@ async function runIntro() {
 const introPromise = runIntro();
 
 const heroTyped = document.querySelector("#heroTyped");
+const headingMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-async function runHeroMethodSequence() {
-  if (!heroTyped) return;
-  if (!heroTyped.classList.contains("editorial-title")) return;
-  const heroCopy = heroTyped.closest(".hero-copy");
-  const finalMarkup = heroTyped.innerHTML.trim();
-  const lines = Array.from(heroTyped.querySelectorAll(".hero-line"), (line) => line.textContent);
+function prepareHeading(element) {
+  const label = element.innerText.replace(/\s+/g, " ").trim();
+  if (!element.hasAttribute("aria-label")) element.setAttribute("aria-label", label);
 
-  await introPromise;
-  await wait(180);
+  // Keep every character in its final position while revealing the heading.
+  const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  while (walker.nextNode()) textNodes.push(walker.currentNode);
 
-  heroTyped.innerHTML = "";
-  heroTyped.classList.add("is-typing");
-
-  for (const [lineIndex, line] of lines.entries()) {
-    const typedLine = document.createElement("span");
-    typedLine.className = "hero-line";
-    heroTyped.append(typedLine);
-    for (const char of line) {
-      typedLine.append(char);
-      await wait(char === " " ? 18 : 28);
+  const characters = [];
+  for (const node of textNodes) {
+    if (!node.data.trim()) continue;
+    const fragment = document.createDocumentFragment();
+    for (const character of node.data) {
+      if (/\s/.test(character)) {
+        fragment.append(character);
+        characters.push(null);
+        continue;
+      }
+      const glyph = document.createElement("span");
+      glyph.className = "typed-character";
+      glyph.textContent = character;
+      fragment.append(glyph);
+      characters.push(glyph);
     }
-    if (lineIndex < lines.length - 1) {
-      heroTyped.append(document.createTextNode(" "), document.createElement("br"));
-      await wait(90);
-    }
+    node.replaceWith(fragment);
   }
-
-  await wait(180);
-  heroTyped.innerHTML = finalMarkup;
-  heroTyped.classList.remove("is-typing");
-  heroCopy?.classList.add("is-sequencing");
-  heroTyped.classList.add("is-complete");
+  element.classList.add("is-typing");
+  return characters;
 }
 
-runHeroMethodSequence();
+async function animateHeading(element, characters, characterDelay, spaceDelay) {
+  await Promise.all([introPromise, document.fonts.ready]);
+  for (const character of characters) {
+    if (headingMotion.matches) break;
+    character?.classList.add("is-revealed");
+    await wait(character ? characterDelay : spaceDelay);
+  }
+  element.classList.replace("is-typing", "is-complete");
+}
 
-async function runTypedPageHeroes() {
-  const typedElements = document.querySelectorAll("[data-type-hero]");
-  if (!typedElements.length) return;
-  const typeElement = async (element) => {
-    if (element.dataset.typedReady) return;
-    element.dataset.typedReady = "true";
-    const finalMarkup = element.innerHTML.trim();
-    const lines = element.innerText.split("\n").map((line) => line.trim()).filter(Boolean);
-
-    await introPromise;
-    await wait(160);
-
-    element.innerHTML = "";
-    element.classList.add("is-typing");
-
-    for (const [lineIndex, line] of lines.entries()) {
-      for (const char of line) {
-        element.append(char);
-        await wait(char === " " ? 12 : 22);
-      }
-      if (lineIndex < lines.length - 1) {
-        element.append(document.createElement("br"));
-        await wait(90);
-      }
+function runTypedPageHeroes() {
+  if (headingMotion.matches || !("IntersectionObserver" in window)) return;
+  const typedElements = document.querySelectorAll("#heroTyped.editorial-title, [data-type-hero]");
+  const prepared = new Map();
+  const observer = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      observer.unobserve(target);
+      const characters = prepared.get(target);
+      prepared.delete(target);
+      animateHeading(target, characters, target === heroTyped ? 28 : 22, 12);
     }
+  }, { threshold: 0.2 });
 
-    await wait(160);
-    element.innerHTML = finalMarkup;
-    element.classList.remove("is-typing");
-    element.classList.add("is-complete");
-  };
-
-  const typedObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        typeElement(entry.target);
-        typedObserver.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.35 }
-  );
-
-  typedElements.forEach((element) => {
-    typedObserver.observe(element);
-  });
+  for (const element of typedElements) {
+    prepared.set(element, prepareHeading(element));
+    observer.observe(element);
+  }
 }
 
 runTypedPageHeroes();
@@ -537,19 +515,23 @@ const counters = document.querySelectorAll("[data-count]");
 const counterObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
-      if (!entry.isIntersecting || entry.target.dataset.done) return;
-      entry.target.dataset.done = "true";
-      const target = Number(entry.target.dataset.count);
-      const prefix = entry.target.dataset.prefix || "";
-      const suffix = entry.target.dataset.suffix || "";
+      if (!entry.isIntersecting) return;
+      const counter = entry.target;
+      counterObserver.unobserve(counter);
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      const target = Number(counter.dataset.count);
+      const initial = Number(counter.dataset.countStart ?? 0);
+      const prefix = counter.dataset.prefix || "";
+      const suffix = counter.dataset.suffix || "";
       const start = performance.now();
       const duration = 1400;
 
       function tick(now) {
         const progress = Math.min((now - start) / duration, 1);
         const eased = 1 - Math.pow(1 - progress, 3);
-        const value = Math.round(target * eased);
-        entry.target.textContent = `${prefix}${value}${suffix}`;
+        const value = Math.round(initial + (target - initial) * eased);
+        counter.textContent = `${prefix}${value}${suffix}`;
         if (progress < 1) requestAnimationFrame(tick);
       }
 
@@ -950,31 +932,55 @@ document.querySelectorAll(".service-toggle").forEach((button) => {
 });
 
 document.querySelectorAll("[data-logo-track]").forEach((track) => {
-  let isDragging = false;
+  const controls = track.parentElement.querySelectorAll("[data-logo-step]");
+  let dragPointer = null;
   let startX = 0;
   let startScroll = 0;
 
   const stopDragging = () => {
-    isDragging = false;
+    dragPointer = null;
     track.classList.remove("is-dragging");
   };
 
   track.addEventListener("pointerdown", (event) => {
-    isDragging = true;
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
+    dragPointer = event.pointerId;
     startX = event.clientX;
     startScroll = track.scrollLeft;
     track.classList.add("is-dragging");
-    track.setPointerCapture?.(event.pointerId);
+    track.setPointerCapture(event.pointerId);
   });
 
   track.addEventListener("pointermove", (event) => {
-    if (!isDragging) return;
+    if (event.pointerId !== dragPointer) return;
     track.scrollLeft = startScroll - (event.clientX - startX);
   });
 
-  track.addEventListener("pointerup", stopDragging);
-  track.addEventListener("pointercancel", stopDragging);
-  track.addEventListener("mouseleave", stopDragging);
+  track.addEventListener("lostpointercapture", stopDragging);
+
+  const syncControls = () => {
+    const atStart = track.scrollLeft <= 1;
+    const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+    controls.forEach((button) => {
+      button.setAttribute("aria-disabled", String(button.dataset.logoStep === "-1" ? atStart : atEnd));
+    });
+  };
+
+  controls.forEach((button) => {
+    button.addEventListener("click", () => {
+      if (button.getAttribute("aria-disabled") === "true") return;
+      const [first, second] = track.children;
+      const step = second.offsetLeft - first.offsetLeft;
+      track.scrollBy({
+        left: step * Number(button.dataset.logoStep),
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
+      });
+    });
+  });
+
+  track.addEventListener("scroll", syncControls, { passive: true });
+  new ResizeObserver(syncControls).observe(track);
+  syncControls();
 });
 
 const caseDetails = {

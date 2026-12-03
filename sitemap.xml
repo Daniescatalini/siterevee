@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://reveebrand.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/servicos</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -36,13 +36,13 @@
   </url>
   <url>
     <loc>https://reveebrand.com/cultura</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/sobre</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/revee-brand</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -94,100 +94,328 @@
   </url>
   <url>
     <loc>https://reveebrand.com/aplicar</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://reveebrand.com/projetos/c-arq</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/beleza-wellness</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://reveebrand.com/projetos/cavali-carvalho</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://reveebrand.com/projetos/studio-natalia-deitos</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://reveebrand.com/projetos/gourmet-house</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://reveebrand.com/projetos/vontri</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/revee-brand-beleza-wellness-packaging.webp</image:loc>
+      <image:caption>Embalagem Beleza Wellness sobre pedra natural</image:caption>
+      <image:title>Beleza Wellness — Revee Brand</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/zurali</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/editorial.webp</image:loc>
+      <image:caption>Aplicação do monograma Zurali em uma imagem editorial de moda feminina — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/cartao.webp</image:loc>
+      <image:caption>Assinatura Zurali em duas linhas aplicada a um cartão sobre pedra natural — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://reveebrand.com/assets/optimized/zurali/capa.webp</image:loc>
-      <image:caption>Naming e identidade visual Zurali, marca de moda feminina.</image:caption>
+      <image:caption>Caixa Zurali com logotipo branco sobre papel kraft, sob luz natural — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/sacola-clara.webp</image:loc>
+      <image:caption>Sacola Zurali com assinatura horizontal, em uma composição de moda em tons claros — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/sacola-escura.webp</image:loc>
+      <image:caption>Sacola Zurali com assinatura vertical em uma composição de moda urbana — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/logotipo.webp</image:loc>
+      <image:caption>Logotipo principal Zurali em branco sobre fundo marrom escuro — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/assinatura.webp</image:loc>
+      <image:caption>Variação do logotipo Zurali em duas linhas sobre fundo claro — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/sistema.webp</image:loc>
+      <image:caption>Composição do nome Zurali em quatro lados sobre fundo neutro — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/composicao.webp</image:loc>
+      <image:caption>Composição gráfica com o nome Zurali em quatro lados, aplicada a um cartão — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/campanha.webp</image:loc>
+      <image:caption>Imagem de campanha Zurali entre materiais naturais e tons neutros — projeto da Revee Brand</image:caption>
+      <image:title>Zurali — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/zurali/etiqueta.webp</image:loc>
+      <image:caption>Etiqueta clara com a assinatura Zurali em duas linhas sobre fundo preto — projeto da Revee Brand</image:caption>
       <image:title>Zurali — Revee Brand</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/rallen</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/painel.webp</image:loc>
+      <image:caption>Aplicação de campanha Rallen em um painel urbano com fotografia de moda — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/assinatura.webp</image:loc>
+      <image:caption>Cartão vermelho com a assinatura Rallen Store em branco — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://reveebrand.com/assets/optimized/rallen/capa.webp</image:loc>
-      <image:caption>Identidade visual Rallen, marca de moda feminina.</image:caption>
+      <image:caption>Três painéis de campanha Rallen em vermelho e branco, com fotografias de moda e monograma — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/conceito.webp</image:loc>
+      <image:caption>Monograma Rallen ao lado de uma composição com sandálias vermelhas — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/cartoes.webp</image:loc>
+      <image:caption>Cartões Rallen com logotipo e monograma, sob luz e sombras — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/etiqueta-tecido.webp</image:loc>
+      <image:caption>Logotipo Rallen em uma etiqueta costurada sobre tecido claro — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/sacola-branca.webp</image:loc>
+      <image:caption>Sacola branca Rallen com alças vermelhas sobre uma escadaria — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/relevo.webp</image:loc>
+      <image:caption>Cartões vermelhos e claros com logotipo e monograma Rallen em relevo — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/tag.webp</image:loc>
+      <image:caption>Tag Rallen com assinatura vertical e fita vermelha — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/sacola-kraft.webp</image:loc>
+      <image:caption>Sacola kraft com assinatura Rallen em branco na vertical — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/tags.webp</image:loc>
+      <image:caption>Etiquetas Rallen em vermelho e branco aplicadas sobre pedra clara — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/embalagem.webp</image:loc>
+      <image:caption>Caixa Rallen em papel kraft sendo segurada pelas mãos — projeto da Revee Brand</image:caption>
+      <image:title>Rallen — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/rallen/social.webp</image:loc>
+      <image:caption>Aplicações da identidade Rallen em três layouts de stories — projeto da Revee Brand</image:caption>
       <image:title>Rallen — Revee Brand</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://reveebrand.com/projetos/calari</loc>
-    <lastmod>2026-11-16</lastmod>
+    <loc>https://reveebrand.com/projetos/unare</loc>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/unare/sacola.webp</image:loc>
+      <image:caption>Sacola Unare sobre madeira</image:caption>
+      <image:title>Unare — Revee Brand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://reveebrand.com/projetos/calari</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/digital.webp</image:loc>
+      <image:caption>Aplicação da identidade Calari em um layout de loja digital apresentado em tablet — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/caixas.webp</image:loc>
+      <image:caption>Caixas Calari com logotipo, estampa floral e a frase Para vestir o que te faz florescer — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/sacola.webp</image:loc>
+      <image:caption>Sacola Calari em tom caramelo com assinatura e ilustrações florais — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://reveebrand.com/assets/optimized/calari/capa.webp</image:loc>
-      <image:caption>Identidade visual Calari, marca de moda feminina.</image:caption>
+      <image:caption>Universo visual Calari com fotografias de moda, logotipo, monograma e ilustrações florais em tons terrosos — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/moodboard.webp</image:loc>
+      <image:caption>Composição Calari com referências de moda, tecidos e cores naturais — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/cartoes.webp</image:loc>
+      <image:caption>Cartões Calari em tons claros e terrosos com logotipo e monograma — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/editorial.webp</image:loc>
+      <image:caption>Composição editorial Calari com fotografia de moda e assinatura da marca — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/impressos.webp</image:loc>
+      <image:caption>Dois impressos Calari com fotografias de moda, logotipo e monograma — projeto da Revee Brand</image:caption>
+      <image:title>Calari — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/calari/campanha.webp</image:loc>
+      <image:caption>Simulação de campanha Calari em painel urbano com a frase Suavidade que transforma o seu vestir — projeto da Revee Brand</image:caption>
       <image:title>Calari — Revee Brand</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://reveebrand.com/projetos/reuse-vintage</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/capa.webp</image:loc>
+      <image:caption>Caixa kraft da Reuse Vintage com logotipo branco sobre fundo escuro.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/cartao.webp</image:loc>
+      <image:caption>Cartão marrom da Reuse Vintage segurado por uma mão diante de folhas verdes.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/etiqueta.webp</image:loc>
+      <image:caption>Etiqueta kraft com assinatura branca da Reuse Vintage sobre tecido claro e madeira.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/papelaria.webp</image:loc>
+      <image:caption>Cartões da Reuse Vintage sobre folhas com a frase Peças com passado. Escolhas com propósito.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/editorial.webp</image:loc>
+      <image:caption>Peça editorial da Reuse Vintage com fotografia de moda sobre folhas secas.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/embalagem-tecido.webp</image:loc>
+      <image:caption>Caixa com assinatura da Reuse Vintage sobre tecido estampado em dourado e azul.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/embalagem-ladrilho.webp</image:loc>
+      <image:caption>Caixa kraft da Reuse Vintage sobre piso de ladrilhos verdes e brancos.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/bolsa-porta.webp</image:loc>
+      <image:caption>Bolsa de tecido da Reuse Vintage pendurada em uma porta vermelha.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/bolsa-jardim.webp</image:loc>
+      <image:caption>Bolsa de tecido da Reuse Vintage sobre uma cerca viva, com céu azul ao fundo.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/cartao-vertical.webp</image:loc>
+      <image:caption>Enquadramento vertical do cartão marrom da Reuse Vintage entre folhas.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/reuse-vintage/papelaria-vertical.webp</image:loc>
+      <image:caption>Enquadramento vertical dos cartões em papel kraft da Reuse Vintage sobre folhas.</image:caption>
+      <image:title>Reuse Vintage — Revee Brand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://reveebrand.com/projetos/instituto-moda-regenerativa</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/instituto-moda-regenerativa/capa.webp</image:loc>
+      <image:caption>Cartão do Instituto Moda Regenerativa sobre musgo e folhas.</image:caption>
+      <image:title>Instituto Moda Regenerativa — Revee Brand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/instituto-moda-regenerativa/kit-papelaria.webp</image:loc>
+      <image:caption>Bolsa de tecido, caderno e caneta com a identidade do Instituto Moda Regenerativa.</image:caption>
+      <image:title>Aplicações da identidade do IMR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/instituto-moda-regenerativa/garrafa-e-estojo.webp</image:loc>
+      <image:caption>Garrafa de vidro e estojo de tecido com assinaturas do Instituto Moda Regenerativa.</image:caption>
+      <image:title>Identidade visual do IMR aplicada em garrafa e estojo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/instituto-moda-regenerativa/bolsa-de-tecido.webp</image:loc>
+      <image:caption>Bolsa de tecido do Instituto Moda Regenerativa sobre uma rocha.</image:caption>
+      <image:title>Bolsa de tecido do IMR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/instituto-moda-regenerativa/sacola-kraft.webp</image:loc>
+      <image:caption>Sacola kraft com o símbolo e a sigla IMR entre folhas verdes.</image:caption>
+      <image:title>Sacola kraft do IMR</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://reveebrand.com/thejournal</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/daniela-escatalini</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/thejournal/ainda-vale-a-pena-ser-designer-em-2026</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/thejournal/fotografia-crescimento-profissional</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

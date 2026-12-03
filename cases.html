@@ -42,6 +42,8 @@
     <link rel="preload" href="assets/fonts/NeueMontreal-Regular.otf" as="font" type="font/otf" crossorigin />
     <link rel="preload" href="assets/fonts/Montserrat-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="fashion-cases.css?v=4" />
+    <link rel="stylesheet" href="/site-theme.css" />
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -64,8 +66,8 @@
     {
       "@type": "ImageObject",
       "@id": "https://reveebrand.com/projetos#primaryimage",
-      "url": "https://reveebrand.com/assets/seo/revee-brand-c-arq-case.webp",
-      "caption": "Projeto de branding e identidade visual C.ARQ desenvolvido pela Revee Brand"
+      "url": "https://reveebrand.com/assets/optimized/unare/sacola.webp",
+      "caption": "Sacola Unare sobre madeira"
     },
     {
       "@type": "BreadcrumbList",
@@ -87,7 +89,7 @@
   ]
 }</script>
   </head>
-  <body>
+  <body class="site-standard">
     <header class="site-header">
       <a class="brand-mark" href="/" aria-label="Revee Brand"><img decoding="async" src="assets/brand/revee-brand-logo-oficial.svg" alt="Revee Brand — identidade visual e naming"></a>
       <button class="glass-menu-button" type="button" aria-expanded="false" aria-controls="siteMenu"><span class="menu-dot"></span><span>Menu</span></button>
@@ -109,81 +111,48 @@
     <main class="page">
       <section class="page-hero case-hero">
         <div class="section-label">Portfólio</div>
-        <h1 class="page-intro" data-type-hero>Histórias, conceitos<br>e identidades próprias.</h1>
+        <h1 class="page-intro" data-type-hero>Histórias, conceitos e <strong class="site-heading-accent">identidades próprias.</strong></h1>
       </section>
       <section class="case-stack reveal-sequence">
+        <!-- Projetos em ordem de inclusão, do mais recente ao mais antigo. -->
+        <a href="/projetos/reuse-vintage">
+          <img src="assets/optimized/reuse-vintage/capa.webp" width="1920" height="1280" alt="Caixa kraft da Reuse Vintage com logotipo branco sobre fundo escuro." loading="eager" fetchpriority="high" decoding="async" />
+          <div>
+            <span>MODA CIRCULAR</span>
+            <h2><strong>Reuse Vintage</strong></h2>
+            <p>Identidade visual para uma curadoria vintage que valoriza a história de cada peça.</p>
+            <small>Identidade visual</small><small>Identidade verbal</small><small>Aplicações</small>
+          </div>
+        </a>
+        <a href="/projetos/instituto-moda-regenerativa">
+          <img src="assets/optimized/instituto-moda-regenerativa/capa.webp" width="1920" height="1085" alt="Cartão com a identidade visual do Instituto Moda Regenerativa sobre musgo e folhas." loading="lazy" decoding="async" />
+          <div>
+            <span>MODA REGENERATIVA</span>
+            <h2><strong>Instituto Moda Regenerativa</strong></h2>
+            <p>Identidade visual para uma iniciativa que conecta moda, educação ambiental e inclusão.</p>
+            <small>Identidade visual</small><small>Aplicações</small>
+          </div>
+        </a>
+        <a href="/projetos/unare"><img src="assets/optimized/unare/sacola.webp" width="1920" height="1920" alt="Sacola Unare sobre madeira" loading="lazy" decoding="async" style="--case-cover-focus: 50% 54%" /><div><span>MODA FEMININA</span><h2><strong>Unare</strong></h2><p>A elegância de ser quem você é.</p><small>Naming · Identidade visual</small><span class="text-link">Ver projeto →</span></div></a>
         <a href="/projetos/calari">
-          <img loading="eager" fetchpriority="high" decoding="async" src="assets/optimized/calari/capa.webp" width="1280" height="800" alt="Campanha Calari com a identidade visual criada pela Revee Brand" />
+          <img src="assets/optimized/calari/digital.webp" width="1725" height="1294" alt="Aplicação da identidade Calari em uma loja digital apresentada em um tablet." loading="lazy" decoding="async" />
           <div><span>MODA FEMININA</span><h2><strong>Calari</strong></h2><p>Identidade visual para uma marca de moda feminina que conecta leveza, acolhimento e elegância.</p><small>Identidade visual</small><small>Universo visual</small><small>Moda feminina</small></div>
         </a>
         <a href="/projetos/rallen">
-          <img loading="lazy" decoding="async" src="assets/optimized/rallen/capa.webp" width="1920" height="1280" alt="Campanha Rallen com a identidade visual criada pela Revee Brand" />
+          <img src="assets/optimized/rallen/painel.webp" width="1920" height="1440" alt="Campanha Rallen com modelo de vermelho em um painel iluminado no metrô." loading="lazy" decoding="async" style="--case-cover-focus: 63% 44%" />
           <div><span>MODA FEMININA</span><h2><strong>Rallen</strong></h2><p>Identidade visual para uma marca de moda feminina que conecta elegância, autenticidade e confiança.</p><small>Identidade visual</small><small>Monograma</small><small>Moda feminina</small></div>
         </a>
         <a href="/projetos/zurali">
-          <img loading="lazy" decoding="async" src="assets/optimized/zurali/capa.webp" width="1920" height="1280" alt="Caixa Zurali com a identidade visual criada pela Revee Brand" />
+          <img src="assets/optimized/zurali/editorial.webp" width="1920" height="1920" alt="Fotografia de moda e monograma Zurali aplicados em uma peça editorial impressa." loading="lazy" decoding="async" />
           <div><span>MODA FEMININA</span><h2><strong>Zurali</strong></h2><p>Criação de nome e identidade visual para uma marca de moda feminina que expressa equilíbrio, delicadeza e força.</p><small>Naming</small><small>Identidade visual</small><small>Moda feminina</small></div>
         </a>
-        <a class="case-stack-motion" href="/projetos/c-arq">
-          <video
-            src="assets/optimized/revee-brand-c-arq-identidade-visual-motion.mp4"
-            muted
-            loop
-            playsinline
-            autoplay
-            preload="metadata"
-            aria-label="Motion C.ARQ"
-          ></video>
-          <div>
-            <span>PROJETO 01 · ARQUITETURA</span>
-            <h2><strong>C.ARQ</strong></h2>
-            <p>Identidade visual para uma marca de arquitetura que aproxima acolhimento, bem-estar e cuidado com os espaços.</p>
-            <small>Identidade visual</small><small>Conceito</small><small>Arquitetura</small>
-          </div>
-        </a>
         <a href="/projetos/beleza-wellness">
-          <img loading="lazy" decoding="async" src="assets/optimized/revee-brand-beleza-wellness-packaging.webp" alt="Projeto de rebranding e packaging Beleza Wellness desenvolvido pela Revee Brand" />
+          <img src="assets/optimized/revee-brand-beleza-wellness-packaging.webp" width="1920" height="1279" alt="Projeto de rebranding e packaging Beleza Wellness desenvolvido pela Revee Brand" loading="lazy" decoding="async" />
           <div>
-            <span>PROJETO 02 · BELEZA</span>
+            <span>BELEZA</span>
             <h2>Beleza <strong>Wellness</strong></h2>
             <p>Redesign e sistema de embalagens para construir unidade visual entre os produtos de uma marca de cuidados capilares.</p>
             <small>Redesign</small><small>Embalagens</small><small>Beleza</small>
-          </div>
-        </a>
-        <a href="/projetos/cavali-carvalho">
-          <img loading="lazy" decoding="async" src="assets/optimized/revee-brand-cavali-carvalho-branding.webp" alt="Projeto de branding e website Cavali Carvalho desenvolvido pela Revee Brand" />
-          <div>
-            <span>PROJETO 03 · ARQUITETURA E ENGENHARIA</span>
-            <h2><strong>Cavali</strong>Carvalho</h2>
-            <p>Identidade visual para conectar arquitetura e engenharia em uma apresentação que expressa precisão e confiança.</p>
-            <small>Identidade visual</small><small>Conceito</small><small>Arquitetura e engenharia</small>
-          </div>
-        </a>
-        <a href="/projetos/studio-natalia-deitos">
-          <img loading="lazy" decoding="async" src="assets/optimized/revee-brand-studio-natalia-deitos-capa.webp" alt="Projeto de branding e identidade visual Studio Natália Deitos desenvolvido pela Revee Brand" />
-          <div>
-            <span>PROJETO 04 · ARQUITETURA</span>
-            <h2>Studio <strong>Natália Deitos</strong></h2>
-            <p>Identidade visual inspirada em uma arquitetura que considera as histórias, os hábitos e a forma de viver das pessoas.</p>
-            <small>Identidade visual</small><small>Direção criativa</small><small>Arquitetura</small>
-          </div>
-        </a>
-        <a href="/projetos/gourmet-house">
-          <img loading="lazy" decoding="async" src="assets/optimized/revee-brand-gourmet-house-capa.webp" alt="Projeto de branding Gourmet House desenvolvido pela Revee Brand" />
-          <div>
-            <span>PROJETO 05 · ALIMENTAÇÃO</span>
-            <h2>Gourmet <strong>House</strong></h2>
-            <p>Identidade visual para uma marca de alimentação, explorando referências e elementos ligados ao universo dos hambúrgueres.</p>
-            <small>Identidade visual</small><small>Conceito</small><small>Alimentação</small>
-          </div>
-        </a>
-        <a href="/projetos/vontri">
-          <img loading="lazy" decoding="async" src="assets/optimized/revee-brand-vontri-capa.jpg" alt="Projeto de branding Vontri desenvolvido pela Revee Brand" />
-          <div>
-            <span>PROJETO 06 · TECNOLOGIA</span>
-            <h2><strong>Vontri</strong></h2>
-            <p>Criação de nome e identidade visual para uma marca de tecnologia, conectando linguagem, conceito e expressão gráfica.</p>
-            <small>Naming</small><small>Identidade visual</small><small>Tecnologia</small>
           </div>
         </a>
       </section>

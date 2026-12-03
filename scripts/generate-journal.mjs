@@ -156,8 +156,10 @@ const header = () => `
       </a>
       <nav class="journal-primary-nav" aria-label="Navegação do Journal">
         <a href="${journalPath}#materias">Matérias</a>
+        <a href="/sobre">Conhecer a Revee</a>
         <a href="${journalPath}#colunistas">Colunistas</a>
       </nav>
+      <a class="journal-quote-link" href="/aplicar">Iniciar um projeto</a>
     </header>
     <nav class="journal-topic-nav" aria-label="Temas do Journal">
       ${journalCategories.filter((category) => category !== "Conversas").map((category) => `<a href="${journalPath}?tag=${encodeURIComponent(category)}">${category}</a>`).join("")}
@@ -204,6 +206,7 @@ const head = ({ title, description, path, image = socialFallback, type = "websit
     <link rel="preload" href="/assets/fonts/Montserrat-Regular.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/journal.css" />
+    <link rel="stylesheet" href="/site-theme.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -258,12 +261,12 @@ const journalSchema = {
 const journalHtml = `<!doctype html>
 <html lang="pt-BR">
 ${head({ title: "The Revee Journal | Branding, Posicionamento e Tendências", description: "Perspectivas da Revee Brand sobre branding, posicionamento, imagem, marketing, vendas, negócios e tendências para marcas em crescimento.", path: journalPath, image: journalSocialImage, schema: journalSchema })}
-  <body class="journal-body journal-home">
+  <body class="site-standard journal-body journal-home">
 ${header()}
     <main>
       <section class="journal-hero journal-edition-intro">
         <div class="journal-kicker">Perspectivas sobre estratégia, imagem e cultura de marca</div>
-        <h1><span>Ideias que atravessam</span><em>marcas, negócios e cultura.</em></h1>
+        <h1 data-type-hero>Ideias que atravessam <span>marcas, negócios e <strong class="site-heading-accent">cultura.</strong></span></h1>
         <p>Perspectivas para compreender o presente, questionar o óbvio e construir marcas mais relevantes.</p>
       </section>
 
@@ -367,7 +370,7 @@ for (const article of journalArticles) {
   const articleHtml = `<!doctype html>
 <html lang="pt-BR">
 ${head({ title: `${article.title} | The Revee Journal`, description: article.description, path, image: article.socialImage || article.coverImage, type: "article", schema: articleSchema })}
-  <body class="journal-body article-body" data-article-title="${escapeHtml(article.title)}" data-article-slug="${escapeHtml(article.slug)}" data-article-category="${article.category}" data-article-author="${escapeHtml(article.author)}" data-article-summary="${escapeHtml(article.description || article.subtitle)}" data-article-url="${domain}${path}">
+  <body class="site-standard journal-body article-body" data-article-title="${escapeHtml(article.title)}" data-article-slug="${escapeHtml(article.slug)}" data-article-category="${article.category}" data-article-author="${escapeHtml(article.author)}" data-article-summary="${escapeHtml(article.description || article.subtitle)}" data-article-url="${domain}${path}">
 ${header()}
     <main>
       <article class="journal-article">
@@ -451,7 +454,7 @@ const danielaSchema = {
 const danielaHtml = `<!doctype html>
 <html lang="pt-BR">
 ${head({ title: "Daniela Escatalini | Brand Strategist & Creative Director", description: danielaDescription, path: danielaPath, image: danielaAuthorImage, type: "profile", schema: danielaSchema })}
-  <body class="journal-body author-page">
+  <body class="site-standard journal-body author-page">
 ${header()}
     <main>
       <section class="author-hero">
