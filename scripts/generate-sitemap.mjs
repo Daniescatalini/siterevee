@@ -5,6 +5,8 @@ const pages = [
   ["/", "1.0"],
   ["/servicos", "0.9"],
   ["/projetos", "0.9"],
+  ["/projetos/curvas-e-cachos", "0.8"],
+  ["/projetos/estamore", "0.8"],
   ["/cultura", "0.7"],
   ["/sobre", "0.8"],
   ["/revee-brand", "0.9"],
@@ -22,6 +24,8 @@ const pages = [
 ];
 
 const imageEntries = {
+  "/projetos/curvas-e-cachos": [["assets/optimized/curvas-e-cachos/capa.webp", "Monograma sobre o retrato de uma mulher de cachos grisalhos", "Curvas & Cachos — Revee Brand"]],
+  "/projetos/estamore": [["assets/optimized/estamore/bolsa.webp", "Bolsa Estamore com estampa floral na porta de um carro vermelho", "Estamore — Revee Brand"]],
   "/projetos/reuse-vintage": [
     ["assets/optimized/reuse-vintage/capa.webp", "Caixa kraft da Reuse Vintage com logotipo branco sobre fundo escuro.", "Reuse Vintage — Revee Brand"],
     ["assets/optimized/reuse-vintage/cartao.webp", "Cartão marrom da Reuse Vintage segurado por uma mão diante de folhas verdes.", "Reuse Vintage — Revee Brand"],
@@ -114,7 +118,7 @@ const imageEntries = {
 const imageXml = (path) => (imageEntries[path] || []).map(([src, caption, title]) => `    <image:image>
       <image:loc>https://reveebrand.com/${src}</image:loc>
       <image:caption>${caption}</image:caption>
-      <image:title>${title}</image:title>
+      <image:title>${title.replaceAll("&", "&amp;")}</image:title>
     </image:image>`).join("\n");
 
 const today = new Date().toISOString().slice(0, 10);

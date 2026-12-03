@@ -30,6 +30,10 @@
 
 /case-unare.html /projetos/unare 301!
 /projetos/unare /case-unare.html 200
+/case-estamore.html /projetos/estamore 301!
+/case-curvas-e-cachos.html /projetos/curvas-e-cachos 301!
+/projetos/estamore /case-estamore.html 200
+/projetos/curvas-e-cachos /case-curvas-e-cachos.html 200
 /case-calari.html /projetos/calari 301!
 /projetos/calari /case-calari.html 200
 /case-instituto-moda-regenerativa.html /projetos/instituto-moda-regenerativa 301!

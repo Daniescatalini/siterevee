@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://reveebrand.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/servicos</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -35,14 +35,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://reveebrand.com/projetos/curvas-e-cachos</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/curvas-e-cachos/capa.webp</image:loc>
+      <image:caption>Monograma sobre o retrato de uma mulher de cachos grisalhos</image:caption>
+      <image:title>Curvas &amp; Cachos — Revee Brand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://reveebrand.com/projetos/estamore</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reveebrand.com/assets/optimized/estamore/bolsa.webp</image:loc>
+      <image:caption>Bolsa Estamore com estampa floral na porta de um carro vermelho</image:caption>
+      <image:title>Estamore — Revee Brand</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://reveebrand.com/cultura</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/sobre</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -58,7 +80,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/revee-brand</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -94,13 +116,13 @@
   </url>
   <url>
     <loc>https://reveebrand.com/aplicar</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/beleza-wellness</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -111,7 +133,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/zurali</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -172,7 +194,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/rallen</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -243,7 +265,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/unare</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -254,7 +276,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/calari</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -305,7 +327,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/reuse-vintage</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -366,7 +388,7 @@
   </url>
   <url>
     <loc>https://reveebrand.com/projetos/instituto-moda-regenerativa</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -397,25 +419,25 @@
   </url>
   <url>
     <loc>https://reveebrand.com/thejournal</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/daniela-escatalini</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/thejournal/ainda-vale-a-pena-ser-designer-em-2026</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reveebrand.com/thejournal/fotografia-crescimento-profissional</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

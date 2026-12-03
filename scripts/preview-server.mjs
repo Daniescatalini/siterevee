@@ -19,6 +19,8 @@ const routes = new Map([
   ["/projetos/zurali", "case-zurali.html"],
   ["/projetos/rallen", "case-rallen.html"],
   ["/projetos/unare", "case-unare.html"],
+  ["/projetos/estamore", "case-estamore.html"],
+  ["/projetos/curvas-e-cachos", "case-curvas-e-cachos.html"],
   ["/projetos/calari", "case-calari.html"],
   ["/projetos/instituto-moda-regenerativa", "case-instituto-moda-regenerativa.html"],
   ["/projetos/reuse-vintage", "case-reuse-vintage.html"],
