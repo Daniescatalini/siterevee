@@ -202,12 +202,12 @@ body.site-standard {
 }
 
 .site-standard.journal-body :is(.journal-topic-nav, .journal-edition-intro, .journal-explore, .journal-search-results, .journal-latest, .journal-featured, .author-hero, .author-trajectory, .author-articles, .author-social) {
-  background: #000;
-  color: var(--white);
+  background: #f8f8f6;
+  color: #080808;
 }
 
 .site-standard.journal-body .article-author {
-  background: #0c0c0c;
+  background: #efefec;
 }
 
 .site-standard.journal-body :is(.journal-edition-intro, .author-hero) {
@@ -290,4 +290,28 @@ body.site-standard.article-body .journal-article {
 body.site-standard.article-body .journal-article :is(h1, h2, h3, p, blockquote, li, a, span, time, small, strong, button) {
   color: #080808 !important;
   -webkit-text-fill-color: #080808 !important;
+}
+
+/* Restore the original warm light editorial canvas. */
+body.site-standard.journal-body {
+  --journal-line: rgba(8, 8, 8, .18);
+  background: #f8f8f6;
+  color: #080808;
+}
+.site-standard.journal-body main,
+.site-standard.journal-body .journal-topic-nav {
+  --white: #080808;
+  --muted: #454543;
+  --accent: #080808;
+  --line: rgba(8, 8, 8, .18);
+  color: #080808;
+}
+.site-standard.journal-body .journal-explore {
+  background: #efefec;
+}
+.site-standard.journal-body :is(.journal-newsletter, .author-newsletter, .author-method, .journal-columnist-card) {
+  --white: #f8f8f6;
+  --muted: rgba(255,255,255,.72);
+  --accent: #f8f8f6;
+  color: #f8f8f6;
 }
