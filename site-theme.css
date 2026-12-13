@@ -315,3 +315,34 @@ body.site-standard.journal-body {
   --accent: #f8f8f6;
   color: #f8f8f6;
 }
+
+/* Editorial emphasis and dark author panels. */
+body.site-standard.article-body .article-content blockquote,
+body.site-standard.article-body .article-content blockquote em {
+  font-style: italic;
+}
+body.site-standard.article-body .journal-article :is(h1, h2, h3) strong {
+  font-weight: 700 !important;
+}
+body.site-standard.article-body .journal-article .article-author {
+  background: #090909;
+  color: #f8f8f6;
+}
+body.site-standard.article-body .journal-article .article-author :is(h2, p, a, span, strong) {
+  color: #f8f8f6 !important;
+  -webkit-text-fill-color: #f8f8f6 !important;
+}
+body.site-standard.article-body .article-author .article-author-links a {
+  border-color: rgba(255, 255, 255, .4);
+}
+
+body.site-standard.journal-body.author-page .author-trajectory {
+  --white: #f8f8f6;
+  --muted: #dededb;
+  --accent: #f8f8f6;
+  background: #090909;
+  color: #f8f8f6;
+}
+body.site-standard.journal-body.author-page .author-trajectory :is(h2, p, span) {
+  color: #f8f8f6;
+}

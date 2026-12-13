@@ -32,6 +32,14 @@ const escapeHtml = (value = "") => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
+const headingEmphasis = (text = "") => {
+  const phrases = ["inteligência artificial", "mercado criativo", "criar", "O olhar", "padronização criativa", "valor da profundidade", "experiência humana", "se diferenciar", "entregar estratégia", "repertório criativo", "uma experiência", "bastidores", "Especialize-se", "autonomia técnica e criativa", "responsabilidade", "qualidade", "Revee Brand", "futuro do design", "Referências bibliográficas", "ser designer", "fotografia", "começou", "profissão tão desafiadora", "Mercado em números", "valor dele", "escolheria essa profissão", "Daniela", "Erica"];
+  const phrase = phrases.find(value => text.toLocaleLowerCase("pt-BR").includes(value.toLocaleLowerCase("pt-BR")));
+  if (!phrase) return escapeHtml(text);
+  const start = text.toLocaleLowerCase("pt-BR").indexOf(phrase.toLocaleLowerCase("pt-BR"));
+  return escapeHtml(text.slice(0, start)) + "<strong>" + escapeHtml(text.slice(start, start + phrase.length)) + "</strong>" + escapeHtml(text.slice(start + phrase.length));
+};
+
 const cleanGeneratedHtml = (value = "") => String(value).replace(/[ \t]+$/gm, "");
 
 const cleanMarkdown = (value = "") => String(value)
@@ -224,7 +232,7 @@ const card = (article, className = "journal-card") => `
     </a>
     <div class="journal-card-copy">
       <div class="journal-card-meta"><span>${article.demo ? "Matéria demonstrativa · " : ""}${article.category}</span><span>${article.readingTime}</span></div>
-      <h2><a href="${journalPath}/${article.slug}">${escapeHtml(article.title)}</a></h2>
+      <h2><a href="${journalPath}/${article.slug}">${headingEmphasis(article.title)}</a></h2>
       <p>${escapeHtml(article.subtitle)}</p>
       ${tagLinks(article)}
       <div class="journal-card-byline"><span>Por ${authorName(article)}</span><span>${article.displayDate}</span></div>
@@ -290,7 +298,7 @@ ${header()}
           <a class="journal-featured-media" href="${journalPath}/${featured.slug}"><img decoding="async" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} src="${featured.coverImage}" alt="${escapeHtml(featured.coverAlt)}" /></a>
           <div class="journal-featured-copy">
             <div class="journal-card-meta"><span>${featured.demo ? "Matéria demonstrativa · " : ""}${featured.category}</span><span>${featured.readingTime}</span></div>
-            <h2 ${index === 0 ? 'id="destaque-title"' : ""}><a href="${journalPath}/${featured.slug}">${escapeHtml(featured.title)}</a></h2>
+            <h2 ${index === 0 ? 'id="destaque-title"' : ""}><a href="${journalPath}/${featured.slug}">${headingEmphasis(featured.title)}</a></h2>
             <p>${escapeHtml(featured.subtitle)}</p>
             ${tagLinks(featured)}
             <div class="journal-card-byline"><span>Por ${authorName(featured)}</span><span>${featured.displayDate}</span></div>
@@ -330,10 +338,10 @@ ${footer}
 fs.writeFileSync("journal.html", cleanGeneratedHtml(journalHtml));
 
 const renderBlock = (block) => {
-  if (block.type === "subheading") return `<h3>${escapeHtml(block.text)}</h3>`;
+  if (block.type === "subheading") return `<h3>${headingEmphasis(block.text)}</h3>`;
   if (block.type === "lead") return `<p class="article-lead">${escapeHtml(block.text)}</p>`;
-  if (block.type === "heading") return `<h2>${escapeHtml(block.text)}</h2>`;
-  if (block.type === "quote") return `<blockquote>${escapeHtml(block.text)}</blockquote>`;
+  if (block.type === "heading") return `<h2>${headingEmphasis(block.text)}</h2>`;
+  if (block.type === "quote") return `<blockquote><em>${escapeHtml(block.text)}</em></blockquote>`;
   if (block.type === "link") return `<p class="article-inline-link"><a href="${block.href}">${escapeHtml(block.text)} <span aria-hidden="true">↗</span></a></p>`;
   return `<p>${escapeHtml(block.text)}</p>`;
 };
@@ -364,8 +372,8 @@ for (const article of journalArticles) {
     bio: article.authorBio || "Colunista do The Revee Journal, com perspectivas sobre marcas, imagem, negócios e cultura.",
   };
   const profileName = article.author === "Daniela Escatalini"
-    ? `<a href="/daniela-escatalini">${escapeHtml(profile.name)}</a>`
-    : escapeHtml(profile.name);
+    ? `<a href="/daniela-escatalini">${headingEmphasis(profile.name)}</a>`
+    : headingEmphasis(profile.name);
   const profileCompany = profile.company ? ` — ${escapeHtml(profile.company)}` : "";
 
   const articleHtml = `<!doctype html>
@@ -378,7 +386,7 @@ ${header()}
         <header class="article-header">
           <a href="${journalPath}" class="article-back">The Revee Journal</a>
           <span class="article-category">${article.demo ? "Matéria demonstrativa · " : ""}${article.category}</span>
-          <h1>${escapeHtml(article.title)}</h1>
+          <h1>${headingEmphasis(article.title)}</h1>
           <p>${escapeHtml(article.subtitle)}</p>
           <div class="article-meta"><span>Por ${authorName(article)}</span><time datetime="${article.date}">${article.displayDate}</time><span>${article.readingTime}</span></div>
           <button type="button" class="article-like-button" data-journal-like data-journal-slug="${escapeHtml(article.slug)}" aria-pressed="false" hidden>
@@ -390,7 +398,7 @@ ${header()}
         <figure class="article-cover"><img decoding="async" fetchpriority="high" src="${article.coverImage}" alt="${escapeHtml(article.coverAlt)}" /></figure>
         <div class="article-layout">
           <div class="article-content">${article.content.map(renderBlock).join("")}</div>
-          ${relatedArticles.length ? `<aside class="article-related" aria-label="Matérias relacionadas"><span>Leia também</span>${relatedArticles.map((related) => `<article><a href="${journalPath}/${related.slug}"><img loading="lazy" decoding="async" src="${related.coverImage}" alt="${escapeHtml(related.coverAlt)}" /><small>${escapeHtml(related.category)}</small><h2>${escapeHtml(related.title)}</h2></a></article>`).join("")}</aside>` : ""}
+          ${relatedArticles.length ? `<aside class="article-related" aria-label="Matérias relacionadas"><span>Leia também</span>${relatedArticles.map((related) => `<article><a href="${journalPath}/${related.slug}"><img loading="lazy" decoding="async" src="${related.coverImage}" alt="${escapeHtml(related.coverAlt)}" /><small>${escapeHtml(related.category)}</small><h2>${headingEmphasis(related.title)}</h2></a></article>`).join("")}</aside>` : ""}
         </div>
         <div class="article-end-meta"><span>Temas desta matéria</span>${tagLinks(article, "article-tags")}</div>
         <section class="article-share" aria-label="Compartilhar matéria">
@@ -470,7 +478,7 @@ ${header()}
 
       <section class="author-articles reveal" aria-labelledby="artigos-daniela-title">
         <div class="journal-section-heading"><h2 id="artigos-daniela-title">Artigos publicados</h2><p>Perspectivas sobre marca, percepção e crescimento.</p></div>
-        <div class="author-article-grid">${danielaArticles.map((article) => `<article><a class="author-article-media" href="${journalPath}/${article.slug}"><img loading="lazy" decoding="async" src="${article.coverImage}" alt="${escapeHtml(article.coverAlt)}" /></a><span>${escapeHtml(article.category)}</span><h3><a href="${journalPath}/${article.slug}">${escapeHtml(article.title)}</a></h3><p>${escapeHtml(article.subtitle)}</p><div><time datetime="${article.date}">${article.displayDate}</time><span>${article.readingTime}</span></div><a class="journal-read-link" href="${journalPath}/${article.slug}">Ler matéria <span aria-hidden="true">↗</span></a></article>`).join("")}</div>
+        <div class="author-article-grid">${danielaArticles.map((article) => `<article><a class="author-article-media" href="${journalPath}/${article.slug}"><img loading="lazy" decoding="async" src="${article.coverImage}" alt="${escapeHtml(article.coverAlt)}" /></a><span>${escapeHtml(article.category)}</span><h3><a href="${journalPath}/${article.slug}">${headingEmphasis(article.title)}</a></h3><p>${escapeHtml(article.subtitle)}</p><div><time datetime="${article.date}">${article.displayDate}</time><span>${article.readingTime}</span></div><a class="journal-read-link" href="${journalPath}/${article.slug}">Ler matéria <span aria-hidden="true">↗</span></a></article>`).join("")}</div>
       </section>
 
       <section class="author-social reveal" aria-labelledby="redes-title">

@@ -94,11 +94,11 @@ export const journalArticles = [
       "text": "A inteligência artificial me auxiliou na execução. Mas a direção criativa, as decisões, as revisões e o olhar estratégico fizeram parte do meu trabalho como designer."
     },
     {
-      "type": "paragraph",
+      "type": "quote",
       "text": "Essa experiência reforçou algo em que sempre acreditei: dominar uma ferramenta não é o mesmo que dominar uma profissão."
     },
     {
-      "type": "paragraph",
+      "type": "quote",
       "text": "Assim como possuir uma câmera profissional não torna alguém automaticamente fotógrafo, ter acesso à inteligência artificial não torna alguém automaticamente designer."
     },
     {
@@ -303,7 +303,7 @@ export const journalArticles = [
     },
     {
       "type": "paragraph",
-      "text": "Visite exposições, estude movimentos artísticos, acompanhe campanhas de moda, observe embalagens, leia livros, conheça diferentes culturas e analise a comunicação de grandes marcas."
+      "text": "Visite exposições, estude movimentos artísticos, acompanhe campanhas, observe embalagens, leia livros, conheça diferentes culturas e analise a comunicação de grandes marcas."
     },
     {
       "type": "paragraph",
