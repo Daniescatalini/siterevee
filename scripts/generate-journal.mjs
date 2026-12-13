@@ -330,6 +330,7 @@ ${footer}
 fs.writeFileSync("journal.html", cleanGeneratedHtml(journalHtml));
 
 const renderBlock = (block) => {
+  if (block.type === "subheading") return `<h3>${escapeHtml(block.text)}</h3>`;
   if (block.type === "lead") return `<p class="article-lead">${escapeHtml(block.text)}</p>`;
   if (block.type === "heading") return `<h2>${escapeHtml(block.text)}</h2>`;
   if (block.type === "quote") return `<blockquote>${escapeHtml(block.text)}</blockquote>`;
