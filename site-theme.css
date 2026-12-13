@@ -277,3 +277,17 @@ body.site-standard {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Article reading surfaces stay light even when the site chrome is dark. */
+body.site-standard.article-body .journal-article {
+  --white: #080808;
+  --muted: #080808;
+  --accent: #080808;
+  --line: rgba(8, 8, 8, .2);
+  color: #080808;
+  background: #f8f8f6;
+}
+body.site-standard.article-body .journal-article :is(h1, h2, h3, p, blockquote, li, a, span, time, small, strong, button) {
+  color: #080808 !important;
+  -webkit-text-fill-color: #080808 !important;
+}
