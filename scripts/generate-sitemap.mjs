@@ -2,6 +2,7 @@ import fs from "node:fs";
 import { journalArticles } from "../src/content/journal.mjs";
 
 const pages = [
+  ["/sites/", "0.9"],
   ["/", "1.0"],
   ["/servicos", "0.9"],
   ["/projetos", "0.9"],
