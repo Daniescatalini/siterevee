@@ -31,3 +31,15 @@ if ('IntersectionObserver' in window) {
     });
   }));
 }
+
+const originalTitle = document.title;
+document.addEventListener('visibilitychange', () => {
+  document.title = document.hidden ? 'OFERTA LIMITADA' : originalTitle;
+});
+
+const offerToggle = document.querySelector('.offer-toggle');
+offerToggle.addEventListener('click', () => {
+  const paused = offerToggle.parentElement.classList.toggle('is-paused');
+  offerToggle.textContent = paused ? '▶' : 'Ⅱ';
+  offerToggle.setAttribute('aria-label', paused ? 'Retomar faixa de oferta' : 'Pausar faixa de oferta');
+});
